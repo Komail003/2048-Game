@@ -1,0 +1,31 @@
+{
+  "name": "vscode-2048-game",
+  "displayName": "2048 Game",
+  "description": "Play 2048 inside VS Code",
+  "version": "0.0.1",
+  "author": "Komail Abbas",
+  "publisher": "SyedKomailAbbas",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/Komail003/folder-tree-generator.git"
+  },
+  "categories": ["Other"],
+  "activationEvents": [
+    "onCommand:vscode2048.play"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "vscode2048.play",
+        "title": "2048: Play Game"
+      }
+    ]
+  },
+  "categories": ["Fun"],
+  "icon": "icon.png"
+
+}
