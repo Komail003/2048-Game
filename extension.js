@@ -3,7 +3,7 @@ const vscode = require("vscode");
 function activate(context) {
   const disposable = vscode.commands.registerCommand("vscode2048.play", () => {
     const panel = vscode.window.createWebviewPanel(
-      "2048Game",
+      "2048 Game",
       "2048 Game",
       vscode.ViewColumn.One,
       {
